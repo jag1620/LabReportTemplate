@@ -1,0 +1,79 @@
+\documentclass[fontsize=11pt, palette=pfr, showsolutions=true]{modernclassnotes}
+\course{Programming For Robotics} % make sure to use palette=pfr on documentclass parameters
+\coursecode{ME-S07-MRS-TMS-PFR}
+%\course{Real Time Systems}    % make sure to use palette=rts on documentclass parameters
+%\coursecode{ME-S07-MRS-TMS-RTS}
+\term{\today}
+\student{Long Student Name}
+\group{1A / 1B}
+\institution{Innovative Mechanisms and Robots Dept.}
+\assignmentname{Lab.1: Long Title }
+
+\begin{document}
+
+\maketitle
+% Do not add a table of contents
+\section*{Instructions}
+Complete all problems below. Show all step-by-step solutions where possible.
+
+\section*{Section One}
+\begin{exercise}[]
+Which ROS2 version is installed on your computer ?
+\end{exercise}
+
+\begin{solution}
+The command below displays the environment variables on the OS.
+\begin{minted}{bash}
+$ printenv | grep -i ROS
+\end{minted}
+The grep command search and displays lines containing the text ROS. From the results obtained on the terminal, there is a ROS 2 version installed. The ROS2 distribution is humble.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{figures/ros2_version.png}
+    \caption{Enter Caption}
+    \label{fig:placeholder}
+\end{figure}
+\end{solution}
+
+\begin{exercise}[]
+List all the subcommands that you can use with \texttt{ros2} command.
+\end{exercise}
+
+\begin{solution}
+\begin{itemize}
+    \item one: Description1
+    \item two: Description2
+    \item ...
+\end{itemize}
+
+Some Python code example:
+\begin{codebox}[Python Implementation: Robot class]
+\begin{lstlisting}[language=Python, numbers=none]
+class Robot:
+    def __init__(self, name):
+        self.name = name
+        self.battery = 100
+
+    def move(self, distance):
+        self.battery -= distance * 0.5
+        print(f"{self.name} moved {distance} m")
+
+    def status(self):
+        print(f"Robot: {self.name}")
+        print(f"Battery: {self.battery:.1f}%")
+
+# Create an object (instance)
+robot1 = Robot("MobileBot")
+
+# Call methods
+robot1.move(10)
+robot1.status()
+\end{lstlisting}
+\end{codebox}
+\end{solution}
+
+\section*{Other Sections}
+
+
+To develop
+\end{document}
